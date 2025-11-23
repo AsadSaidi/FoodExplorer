@@ -37,7 +37,7 @@
 
 <script setup>
 import { computed } from 'vue'
-import { Recpetes } from '@/assets/db/recipes.js'
+import { Receptes } from '@/assets/db/recipes.js'
 import { useRoute, useRouter } from 'vue-router'
 
 const route = useRoute()
@@ -45,10 +45,11 @@ const router = useRouter()
 
 const recepta = computed(() => {
   const receptaId = parseInt(route.params.id)
-  return Recpetes.find((r) => r.id === receptaId)
+  return Receptes.find((r) => r.id === receptaId)
 })
 
 function tornarEnrere() {
   router.push('/receptes')
 }
+
 </script>

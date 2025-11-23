@@ -4,7 +4,7 @@
 
     <div class="receptes-grid">
       <div
-        v-for="recepta in Recpetes"
+        v-for="recepta in Receptes"
         :key="recepta.id"
         class="recepta-card"
         @click="seleccionarRecepta(recepta.id)"
@@ -23,7 +23,7 @@
 </template>
 
 <script setup>
-import { Recpetes } from '@/assets/db/recipes.js'
+import { Receptes } from '@/assets/db/recipes.js'
 import { useRouter } from 'vue-router'
 
 const router = useRouter()
