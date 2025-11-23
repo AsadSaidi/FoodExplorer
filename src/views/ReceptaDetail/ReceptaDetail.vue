@@ -1,27 +1,54 @@
 <template>
-  <div v-if="recepta">
-    <h1 class="text-3xl font-bold mb-2">{{ recepta.nomPlat }}</h1>
-    <img :src="recepta.imgUrl" alt="" class="mb-4 w-64" />
-    <p>{{ recepta.descripcioPetita }}</p>
+  <div class="receptes-container" v-if="recepta">
+    <button class="btn-back" @click="tornarEnrere">← Tornar</button>
+    
+    <div class="detail-content">
+      <div class="detail-image">
+        <img :src="recepta.imgUrl" :alt="recepta.nomPlat" />
+      </div>
+      
+      <div class="detail-info">
+        <h1 class="detail-title">{{ recepta.nomPlat }}</h1>
+        <p class="detail-description">{{ recepta.descripcioPetita }}</p>
 
-    <h2 class="text-xl font-semibold mt-4">Ingredients:</h2>
-    <ul>
-      <li v-for="ing in recepta.ingredients" :key="ing">{{ ing }}</li>
-    </ul>
+        <div class="section">
+          <h2 class="section-title">Ingredients:</h2>
+          <ul class="ingredients-list">
+            <li v-for="ing in recepta.ingredients" :key="ing">
+              <span class="bullet">•</span> {{ ing }}
+            </li>
+          </ul>
+        </div>
 
-    <h2 class="text-xl font-semibold mt-4">Pas a pas:</h2>
-    <ul>
-      <li v-for="pas in recepta.pasAPas" :key="pas">{{ pas }}</li>
-    </ul>
+        <div class="section">
+          <h2 class="section-title">Pas a pas:</h2>
+          <ol class="steps-list">
+            <li v-for="pas in recepta.pasAPas" :key="pas">{{ pas }}</li>
+          </ol>
+        </div>
+      </div>
+    </div>
   </div>
-  <p v-else>No s'ha trobat la recepta.</p>
+  
+  <div class="receptes-container" v-else>
+    <p class="error-message">No s'ha trobat la recepta.</p>
+  </div>
 </template>
 
 <script setup>
+import { computed } from 'vue'
 import { Recpetes } from '@/assets/db/recipes.js'
-import { useRoute } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
 
 const route = useRoute()
-const receptaId = parseInt(route.params.id)
-const recepta = Recpetes.find((r) => r.id === receptaId)
+const router = useRouter()
+
+const recepta = computed(() => {
+  const receptaId = parseInt(route.params.id)
+  return Recpetes.find((r) => r.id === receptaId)
+})
+
+function tornarEnrere() {
+  router.push('/receptes')
+}
 </script>

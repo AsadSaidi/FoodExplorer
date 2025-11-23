@@ -1,13 +1,20 @@
-<script scoped></script>
+<script setup>
+</script>
+
 <template>
-  <div class="p-6">
-    <h1 class="text-3xl font-bold text-red-500">Benvinguts a Food Explorer</h1>
-    <p class="text-blue-500">Descobreix, explora i consulta delicioses receptes</p>
-    <img
-      src="https://media.hellofresh.com/w_3840,q_auto,f_auto,c_fill,fl_lossy/hellofresh_website/es/cms/SEO/recipes/gourmet/entrecot-de-ternera.jpeg"
-      alt=""
-      class="w-40"
-      style="height: 200px"
-    />
+  <div class="home-container">
+    <div class="content-wrapper">
+      <div class="text-content">
+        <h1 class="main-title">Benvinguts a<br>FoodExplorer</h1>
+        <p class="subtitle">Descobreix, explora i consulta delicioses receptes</p>
+      </div>
+      <div class="image-content">
+        <img
+          src="https://media.hellofresh.com/w_3840,q_auto,f_auto,c_fill,fl_lossy/hellofresh_website/es/cms/SEO/recipes/gourmet/entrecot-de-ternera.jpeg"
+          alt="Deliciosa recepta"
+          class="food-image"
+        />
+      </div>
+    </div>
   </div>
 </template>

@@ -1,23 +1,27 @@
 <script setup>
 import { RouterLink, RouterView } from 'vue-router'
+import './assets/App.css'  // Importar aquí para que sea global
 </script>
 
 <template>
-  <nav>
-    <h1>FoodExplorer</h1>
-    <ul>
-      <li>
-        <RouterLink to="/">Inici</RouterLink>
-      </li>
-      <li>
-        <RouterLink to="/Receptes">Receptes</RouterLink>
-      </li>
-      <li>
-        <RouterLink to="/Gadgets">GadgetShop</RouterLink>
-      </li>
-    </ul>
-  </nav>
-  <router-view />
+  <div>
+    <nav class="navbar">
+      <div class="nav-container">
+        <h1 class="logo">FoodExplorer</h1>
+        <ul class="nav-menu">
+          <li>
+            <RouterLink to="/" class="nav-link">Inici</RouterLink>
+          </li>
+          <li>
+            <RouterLink to="/Receptes" class="nav-link">Receptes</RouterLink>
+          </li>
+          <li>
+            <RouterLink to="/Gadgets" class="nav-link">GadgetShop</RouterLink>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <router-view />
+  </div>
 </template>
 
-<style scoped></style>
