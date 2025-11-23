@@ -1,5 +1,14 @@
-<script setup></script>
+<script setup>
+import CategoryList from './components/CategoryList.vue';
+import Cart from './components/Cart.vue';
+</script>
 
 <template>
-  <h1>GadgetShop</h1>
+  <div class="gadgets-layout">
+    <CategoryList />
+    <Cart />
+  </div>
 </template>
+
+<style scoped>
+</style>
