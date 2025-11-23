@@ -20,7 +20,9 @@ const { cart, total, clearCart } = inject('cartMethods')
           v-for="(item, index) in cart"
           :key="index"
           :item="item"
+          :index="index"
         />
+
       </div>
 
       <div class="cart-summary">

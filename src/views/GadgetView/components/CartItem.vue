@@ -1,21 +1,19 @@
-<script setup>
-import { inject } from 'vue'
-
-defineProps({
-  item: Object
-})
-
-const { removeFromCart } = inject('cartMethods')
-</script>
-
 <template>
   <div class="cart-item">
-    <div class="cart-item-info">
-      <div class="cart-item-name">{{ item.nombreProducto }}</div>
-      <div class="cart-item-price">{{ item.precio }} €</div>
+    <div>
+      {{ item.nombreProducto }} - {{ item.precio }} €
     </div>
-    <button class="btn-remove" @click="removeFromCart(item.id)">
-      🗑️
-    </button>
+    <button @click="removeFromCartByIndex(index)">🗑️</button>
   </div>
 </template>
+
+<script setup>
+import { inject } from 'vue'
+defineProps({
+  item: Object,
+  index: Number
+})
+
+const { removeFromCartByIndex } = inject('cartMethods')
+</script>
+

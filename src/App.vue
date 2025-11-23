@@ -17,8 +17,8 @@ function clearCart() {
   cart.value = []
 }
 
-function removeFromCart(productId) {
-  cart.value = cart.value.filter(item => item.id !== productId)
+function removeFromCartByIndex(index) {
+  cart.value.splice(index, 1)
 }
 
 const total = computed(() =>
@@ -31,7 +31,7 @@ provide('productos', products)
 provide('cartMethods', {
   cart,
   addToCart,
-  removeFromCart,
+  removeFromCartByIndex,
   total,
   clearCart
 })
