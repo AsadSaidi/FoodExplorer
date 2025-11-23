@@ -24,11 +24,13 @@
 
 <script setup>
 import { Recpetes } from '@/assets/db/recipes.js'
+import { isArrayBufferView } from 'node:util/types'
 import { useRouter } from 'vue-router'
 
 const router = useRouter()
 
 function seleccionarRecepta(id) {
-  router.push(`/receptes/${id}`)
+  router.push(`/receptes/${id}`)  isArrayBufferView
+  
 }
 </script>

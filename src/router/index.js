@@ -26,6 +26,11 @@ const router = createRouter({
       name: 'GadgetShop',
       component: () => import('@/views/GadgetView/GadgetView.vue'),
     },
+    {
+      path: '/:pathMatch(.*)*',  // Captura cualquier ruta no definida
+      name: 'notfound',
+      component: () => import('@/views/NotFound.vue'),
+    }
   ],
 })
 
