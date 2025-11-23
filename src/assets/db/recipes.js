@@ -1,4 +1,4 @@
-export const Recpetes = [
+export const Receptes = [
   {
     id: 1,
     nomPlat: 'Paella de marisc',

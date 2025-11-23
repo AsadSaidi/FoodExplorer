@@ -1,0 +1,22 @@
+export const products = [
+  { "id": 1, "nombreProducto": "Smartphone", "precio": 799.99 },
+  { "id": 2, "nombreProducto": "Laptop", "precio": 1299.99 },
+  { "id": 3, "nombreProducto": "Smartwatch", "precio": 299.99 },
+  { "id": 4, "nombreProducto": "Auriculares Inalámbricos", "precio": 149.99 },
+  { "id": 5, "nombreProducto": "Tablet", "precio": 499.99 },
+  { "id": 6, "nombreProducto": "Cámara Digital", "precio": 899.99 },
+  { "id": 7, "nombreProducto": "Dron", "precio": 1199.99 },
+  { "id": 8, "nombreProducto": "Altavoz Inteligente", "precio": 199.99 },
+  { "id": 9, "nombreProducto": "Consola de Juegos", "precio": 399.99 },
+  { "id": 10, "nombreProducto": "Teclado Mecánico", "precio": 99.99 },
+  { "id": 11, "nombreProducto": "Ratón Inalámbrico", "precio": 59.99 },
+  { "id": 12, "nombreProducto": "Monitor LED", "precio": 249.99 },
+  { "id": 13, "nombreProducto": "Proyector", "precio": 399.99 },
+  { "id": 14, "nombreProducto": "Router WiFi", "precio": 129.99 },
+  { "id": 15, "nombreProducto": "Disco Duro Externo", "precio": 99.99 },
+  { "id": 16, "nombreProducto": "Memoria USB", "precio": 29.99 },
+  { "id": 17, "nombreProducto": "Cámara Web", "precio": 79.99 },
+  { "id": 18, "nombreProducto": "Micrófono USB", "precio": 109.99 },
+  { "id": 19, "nombreProducto": "Auriculares VR", "precio": 399.99 },
+  { "id": 20, "nombreProducto": "Smart Light", "precio": 49.99 }
+] 
