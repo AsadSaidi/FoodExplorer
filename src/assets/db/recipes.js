@@ -24,7 +24,7 @@ export const Recpetes = [
       'Coure uns 15 minuts i afegir gambes i musclos al final.',
       'Deixar reposar 5 minuts abans de servir.',
     ],
-    imgUrl: '',
+    imgUrl: 'https://yhoyquecomemos.com/wp-content/uploads/2022/01/paella-marinera-o-paella-de-marisco.jpg',
   },
   {
     id: 2,
@@ -47,7 +47,7 @@ export const Recpetes = [
       'Coure fins que estigui tendre i triturar fins aconseguir una crema suau.',
       'Condimentar amb sal i pebre al gust.',
     ],
-    imgUrl: '',
+    imgUrl: 'https://www.recetasderechupete.com/wp-content/uploads/2022/11/Receta_pure_de_calabaza-1200x779.jpg',
   },
   {
     id: 3,
@@ -60,7 +60,7 @@ export const Recpetes = [
       'Batre els ous i barrejar amb les patates escorregudes.',
       "Cuinar la barreja en una paella amb una mica d'oli fins que quedi daurada per ambdós costats.",
     ],
-    imgUrl: '',
+    imgUrl: 'https://s2.abcstatics.com/media/bienestar/2020/05/22/tortilla-patatas-kSVD--1248x698@abc.jpeg',
   },
   {
     id: 4,
@@ -83,9 +83,10 @@ export const Recpetes = [
       "Condimentar amb oli d'oliva, vinagre, sal i pebre al gust.",
       'Remenar bé i servir fresc.',
     ],
-    imgUrl: '',
+    imgUrl: 'https://comedera.com/wp-content/uploads/sites/9/2024/10/ensalada-mediterranea-de-tomate-aceitunas-y-queso-feta.jpg',
   },
-  {
+  { 
+    id: 5,
     nomPlat: 'Brownie de xocolata',
     descripcioPetita: 'Un dolç compacte i humit, perfecte per als amants del xocolata.',
     ingredients: [
@@ -105,6 +106,6 @@ export const Recpetes = [
       'Abocar en un motlle untat i coure al forn 25-30 minuts a 180°C.',
       'Deixar refredar abans de tallar i servir.',
     ],
-    imgUrl: '',
+    imgUrl: 'https://recetasdecocina.elmundo.es/wp-content/uploads/2016/11/brownie-de-chocolate.jpg',
   },
 ]
